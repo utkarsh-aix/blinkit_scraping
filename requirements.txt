@@ -1,0 +1,9 @@
+selenium
+undetected-chromedriver
+beautifulsoup4
+opencv-python
+pyzbar
+numpy
+requests
+streamlit
+
